@@ -35,8 +35,8 @@ Este piloto tiene la misma estructura y los mismos criterios de evaluación que 
 4. **Commit:** `etapa 1: investigación en Perplexity`
 
 ### Etapa 2 · Síntesis con NotebookLM
-1. Creá un cuaderno nuevo en NotebookLM y cargá como fuentes:
-   - la investigación de Perplexity (probá con el enlace compartido; si NotebookLM no puede leerlo, pegá el texto de las respuestas como *Texto copiado*);
+1. Creá un cuaderno nuevo en NotebookLM y cargá:
+   - Las fuentes obtenidas de la investigación de Perplexity;
    - el contenido de `caso/datos_base.md`, pegado como *Texto copiado*.
 2. Pedile a NotebookLM que arme la síntesis en un archivo .docx, siguiendo las indicaciones de `01-investigacion/sintesis.md`, y subilo a la carpeta `01-investigacion` únicamente.
 3. **Commit:** `etapa 2: síntesis en NotebookLM`
